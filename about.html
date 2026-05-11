@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Me - jastin salvatory pius</title>
+  <meta name="description" content="Learn more about jastin salvatory, a Computer Science student with web development skills." />
+  <meta name="keywords" content="computer science, web development, portfolio, skills, education, HTML, CSS, JS" />
+  <meta name="author" content="jastin salvatory" />
+  <link rel="stylesheet" href="general-style.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background-color: #f9f9f9;
+      color: #333;
+    } 
+    main {
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .about-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .about-left,
+    .about-right {
+      flex: 1;
+      min-width: 300px;
+      background-color: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h1{
+      color: white;
+    }
+     h2 {
+      color: #007bff;
+    }
+
+    figure {
+      margin: 0 0 15px;
+      text-align: center;
+    }
+
+    img {
+      width: 100%;
+      max-width: 200px;
+      border-radius: 10px;
+    }
+
+    figcaption {
+      font-size: 0.9rem;
+      color: #555;
+      margin-top: 5px;
+    }
+
+    .highlight {
+      color: #007bff;
+      font-weight: bold;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .skills-list ul,
+    .interests-list {
+      list-style-type: disc;
+    }
+
+    .skills-list > li {
+      margin-top: 10px;
+    }
+
+    a {
+      color: #007bff;
+      text-decoration: none;
+    }
+    body.dark-mode .about-left,
+    body.dark-mode .about-right {
+      background-color: #1e1e1e;
+    }
+
+
+    @media (max-width: 768px) {
+      .about-container {
+        flex-direction: column;
+      }
+
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      nav a {
+        margin: 5px 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to My Portfolio</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Me</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+      <a href="survey.html">Survey</a>
+    </nav>
+    <button id="themeToggle">Toggle Theme</button>
+  </header>
+
+  <main>
+    <section class="about-container">
+      <!-- Left Column -->
+      <div class="about-left">
+        <h1>About Me</h1>
+        <figure>
+          <img src="9784.jpg" alt="jastin salvatory Profile Picture">
+          <figcaption>Jastin Salvatory Pius — Computer Science (B.Sc.)</figcaption>
+        </figure>
+
+        <h2>Professional Summary</h2>
+        <p>Results-driven Computer Science student (Expected July 2026) with hands-on experience in Flutter mobile development, backend engineering (Node.js / Spring Boot), and applied machine learning. Proven ability to build offline-first applications and scalable backend systems with real-world deployment experience. Ranked Top 15% (9th/82) in an international machine learning competition. Passionate about building reliable, high-impact solutions for low-connectivity environments.</p>
+
+        <h2>Core Technical Skills</h2>
+        <ul class="skills-list">
+          <li><strong>Mobile Development:</strong>
+            <ul>
+              <li>Flutter (Dart), Android (Java)</li>
+              <li>Offline-first architecture (Sqflite, local caching)</li>
+              <li>UI/UX implementation from Figma</li>
+            </ul>
+          </li>
+          <li><strong>Backend Engineering:</strong>
+            <ul>
+              <li>Node.js, Spring Boot, PHP</li>
+              <li>REST API design, MySQL design & optimization</li>
+            </ul>
+          </li>
+          <li><strong>AI & Data Science:</strong>
+            <ul>
+              <li>Machine Learning (classification, prediction)</li>
+              <li>Feature engineering, model evaluation & tuning</li>
+            </ul>
+          </li>
+          <li><strong>Programming & Tools:</strong>
+            <ul>
+              <li>Java, Python, JavaScript, Dart, C++</li>
+              <li>Git/GitHub, Android Studio, VS Code, Figma</li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Right Column -->
+      <div class="about-right">
+        <h2>Professional Experience</h2>
+        <h3>Mobile Application Developer — Ravens Consultants (IPT II)</h3>
+        <p><em>Jul 2025 – Sep 2025</em></p>
+        <ul>
+          <li>Built two production-ready Flutter applications: <strong>Tenzi za Rohoni</strong> and <strong>Rita wa Kashia</strong>.</li>
+          <li>Implemented offline-first architecture using Sqflite for full functionality without internet.</li>
+          <li>Optimized navigation flows and UI performance for responsiveness and maintainability.</li>
+        </ul>
+
+        <h3>Web Development & Security Trainee — University of Dodoma (IPT I)</h3>
+        <p><em>Jul 2024 – Sep 2024</em></p>
+        <ul>
+          <li>Developed a Hall Management System supporting booking and payment workflows.</li>
+          <li>Designed relational database schema and backend transaction logic.</li>
+          <li>Worked with PHP, JavaScript, HTML, and CSS and gained exposure to digital forensics and system security.</li>
+        </ul>
+
+        <h2>Key Projects</h2>
+        <h4>AI-Based Vegetable Disease Detection System (Final Year Project)</h4>
+        <ul>
+          <li>AI-powered image classification for crop disease detection integrated with backend APIs.</li>
+          <li>Focus on preprocessing, feature engineering, and real-time prediction pipelines.</li>
+        </ul>
+
+        <h4>Hall Management System</h4>
+        <ul>
+          <li>Full-stack system for hall booking and payment processing with robust backend workflows.</li>
+        </ul>
+
+        <h4>Flutter Mobile Apps — Tenzi za Rohoni & Rita wa Kashia</h4>
+        <ul>
+          <li>Offline-first mobile apps with local storage and optimized performance for low-resource devices.</li>
+        </ul>
+
+        <h2>Achievements</h2>
+        <p><strong>Zindi AI4EAC Liquidity Stress Early Warning Challenge (2026)</strong></p>
+        <ul>
+          <li>Ranked 9th out of 82 participants (Top 15%).</li>
+          <li>Applied feature engineering, model tuning, and performance evaluation to financial risk prediction.</li>
+        </ul>
+
+        <h2>Education</h2>
+        <p><strong>Bachelor of Science in Computer Science</strong><br>
+        College of Informatics and Virtual Education (CIVE), University of Dodoma<br>
+        Expected Graduation: July 2026</p>
+
+        <h2>Languages</h2>
+        <ul>
+          <li>Swahili — Native</li>
+          <li>English — Professional working proficiency</li>
+        </ul>
+
+        <h2>Referee</h2>
+        <p><strong>Hamadi Mtani</strong><br>
+        Assistant Lecturer, CIVE, University of Dodoma<br>
+        hamadi.mtani@udom.ac.tz | +255 718 500 189</p>
+
+        <h2>Contact</h2>
+        <p>Dodoma, Tanzania<br>
+        Phone: +255 697 840 133<br>
+        Email: <a href="mailto:jastinsalvatory10@gmail.com">jastinsalvatory10@gmail.com</a><br>
+        GitHub: <a href="https://github.com/jastin0012" target="_blank" rel="noopener noreferrer">github.com/jastin0012</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Jastin Salvatory Pius. All rights reserved.
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const toggleBtn = document.getElementById('themeToggle');
+      if (localStorage.getItem('theme') === 'dark') {
+        document.body.classList.add('dark-mode');
+      }
+
+      toggleBtn.addEventListener('click', () => {
+        document.body.classList.toggle('dark-mode');
+        localStorage.setItem('theme',
+          document.body.classList.contains('dark-mode') ? 'dark' : 'light'
+        );
+      });
+    });
+  </script>
+</body>
+</html>
